@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1451" height="260" viewBox="0 0 1451 260" role="img" aria-label="commitzilla / observed on github">
 <rect width="1451" height="260" fill="#0d1117"/>
 <text x="26" y="26" fill="#7d8590" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">commitzilla / observed on github</text>
-<rect x="26" y="50" width="22" height="22" rx="4" fill="#26a641"/>
+<rect x="26" y="50" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="53" y="50" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="80" y="50" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="107" y="50" width="22" height="22" rx="4" fill="#0e4429"/>
@@ -55,11 +55,11 @@
 <rect x="1403" y="50" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="26" y="77" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="53" y="77" width="22" height="22" rx="4" fill="#0e4429"/>
-<rect x="80" y="77" width="22" height="22" rx="4" fill="#006d32"/>
+<rect x="80" y="77" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="107" y="77" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="134" y="77" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="161" y="77" width="22" height="22" rx="4" fill="#006d32"/>
-<rect x="188" y="77" width="22" height="22" rx="4" fill="#39d353"/>
+<rect x="188" y="77" width="22" height="22" rx="4" fill="#26a641"/>
 <rect x="215" y="77" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="242" y="77" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="269" y="77" width="22" height="22" rx="4" fill="#161b22"/>
@@ -109,9 +109,9 @@
 <rect x="53" y="104" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="80" y="104" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="107" y="104" width="22" height="22" rx="4" fill="#0e4429"/>
-<rect x="134" y="104" width="22" height="22" rx="4" fill="#26a641"/>
+<rect x="134" y="104" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="161" y="104" width="22" height="22" rx="4" fill="#39d353"/>
-<rect x="188" y="104" width="22" height="22" rx="4" fill="#26a641"/>
+<rect x="188" y="104" width="22" height="22" rx="4" fill="#39d353"/>
 <rect x="215" y="104" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="242" y="104" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="269" y="104" width="22" height="22" rx="4" fill="#161b22"/>
@@ -157,13 +157,13 @@
 <rect x="1349" y="104" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="1376" y="104" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="1403" y="104" width="22" height="22" rx="4" fill="#161b22"/>
-<rect x="26" y="131" width="22" height="22" rx="4" fill="#006d32"/>
+<rect x="26" y="131" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="53" y="131" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="80" y="131" width="22" height="22" rx="4" fill="#0e4429"/>
-<rect x="107" y="131" width="22" height="22" rx="4" fill="#26a641"/>
-<rect x="134" y="131" width="22" height="22" rx="4" fill="#26a641"/>
+<rect x="107" y="131" width="22" height="22" rx="4" fill="#006d32"/>
+<rect x="134" y="131" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="161" y="131" width="22" height="22" rx="4" fill="#39d353"/>
-<rect x="188" y="131" width="22" height="22" rx="4" fill="#161b22"/>
+<rect x="188" y="131" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="215" y="131" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="242" y="131" width="22" height="22" rx="4" fill="#161b22"/>
 <rect x="269" y="131" width="22" height="22" rx="4" fill="#161b22"/>
@@ -212,7 +212,7 @@
 <rect x="26" y="158" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="53" y="158" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="80" y="158" width="22" height="22" rx="4" fill="#0e4429"/>
-<rect x="107" y="158" width="22" height="22" rx="4" fill="#26a641"/>
+<rect x="107" y="158" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="134" y="158" width="22" height="22" rx="4" fill="#0e4429"/>
 <rect x="161" y="158" width="22" height="22" rx="4" fill="#006d32"/>
 <rect x="188" y="158" width="22" height="22" rx="4" fill="#161b22"/>
