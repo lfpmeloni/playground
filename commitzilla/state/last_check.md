@@ -1,9 +1,9 @@
 # Last supervisor check
 
-_Written by `scripts/record.py` in Actions at 2026-12-10 13:20 UTC.
-Read-back via `html`; graph ends 2026-12-10._
+_Written by `scripts/record.py` in Actions at 2026-12-11 13:21 UTC.
+Read-back via `html`; graph ends 2026-12-11._
 
-**Summary:** painter 2026-12-09: L4/L3 (28) dark · no repairs · dark (14d, unfixable): 2026-11-26, 2026-11-27, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-08, 2026-12-09, 2026-12-10 · bands to check: L2 seen only from 9, we paint 7; L3 seen only from 18, we paint 12; L4 seen only from 28, we paint 18
+**Summary:** painter 2026-12-10: L2/L1 (13) dark · no repairs · dark (14d, unfixable): 2026-11-27, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-08, 2026-12-09, 2026-12-10 · bands to check: L2 seen only from 9, we paint 7; L3 seen only from 18, we paint 12; L4 seen only from 28, we paint 18
 
 - Live bands (count at which each level starts): `{'0': 0, '1': 1, '2': 9, '3': 18, '4': 28}`
 - `level_commits` in use: `{'1': 2, '2': 7, '3': 12, '4': 18}`
@@ -12,7 +12,6 @@ Read-back via `html`; graph ends 2026-12-10._
 
 | Day | Want | Got | Contributions | |
 |---|---|---|---|---|
-| 2026-11-26 | L1 | L2 | 14 | dark |
 | 2026-11-27 | L1 | L2 | 12 | dark |
 | 2026-11-28 | L1 | L1 | 2 | ok |
 | 2026-11-29 | L1 | L1 | 2 | ok |
@@ -26,4 +25,5 @@ Read-back via `html`; graph ends 2026-12-10._
 | 2026-12-07 | L4 | L4 | 28 | ok |
 | 2026-12-08 | L3 | L4 | 32 | dark |
 | 2026-12-09 | L3 | L4 | 28 | dark |
-| 2026-12-10 | L1 | L2 | 11 | dark |
+| 2026-12-10 | L1 | L2 | 13 | dark |
+| 2026-12-11 | L1 | L0 | 0 | PALE |
